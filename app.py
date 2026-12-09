@@ -27,7 +27,7 @@ logging.basicConfig(level=logging.INFO)
 
 FRONTEND_ORIGIN = os.getenv(
     "FRONTEND_ORIGIN",
-    "https://verityai-8c4h.onrender.com/",
+    "https://verityai-8c4h.onrender.com",
 )
 
 CORS(
