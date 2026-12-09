@@ -976,12 +976,7 @@ def internal_error(error):
         "error": "Internal server error."
     }), 500
 
-@app.route("/health", methods=["GET"])
-def health():
-    return jsonify({
-        "status": "ok",
-        "service": "RealityLab AI Backend"
-    }), 200
+
 # ============================================================
 # 16. START SERVER
 # ============================================================
