@@ -27,7 +27,7 @@ logging.basicConfig(level=logging.INFO)
 
 FRONTEND_ORIGIN = os.getenv(
     "FRONTEND_ORIGIN",
-    "http://localhost:5173"
+    "https://verityai-8c4h.onrender.com/",
 )
 
 CORS(
@@ -976,7 +976,12 @@ def internal_error(error):
         "error": "Internal server error."
     }), 500
 
-
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({
+        "status": "ok",
+        "service": "RealityLab AI Backend"
+    }), 200
 # ============================================================
 # 16. START SERVER
 # ============================================================
